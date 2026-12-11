@@ -1,5 +1,5 @@
 {
   "name": "couchbase-agent-skills",
-  "description": "Skills that teach coding agents to build with Couchbase Lite tooling, starting with edge agents on nushell and nu_plugin_cbl.",
-  "version": "0.1.0"
+  "description": "Skills that teach coding agents to build with Couchbase Lite tooling, edge agents on nushell and nu_plugin_cbl, and offline apps on Tauri with tauri-plugin-cblite and tauri-plugin-litert.",
+  "version": "0.2.0"
 }

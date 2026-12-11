@@ -38,6 +38,10 @@ Read `why.md` and `examples/README.md` in the plugin repo (github.com/couchbasel
 | Several sites coordinating | per-site DB + TLS listener + `cbl replication watch` + a board of task documents + conflict closure | example 11 |
 | Memory / retrieval for an LLM agent | documents + vector index + FTS | examples 03, 05 |
 
+## When the user also needs a screen or a phone
+
+The agent here is headless. If people must capture photos or forms, read results on a phone, or chat with a local model, that is an app: use the **tauri-edge-app** skill (Tauri 2 + tauri-plugin-cblite + tauri-plugin-litert). Both sides use Couchbase Lite and the same replication, so the app and the agent meet through a Sync Gateway or peer to peer. Agree early on collection names and document shapes, and give every document ONE writer (the app writes captured facts and requests, the agent writes decisions and results), which removes most conflicts.
+
 ## Setup (build, register)
 
 - Build `cargo build --release --features enterprise` (add `litert` for `.tflite`). Listeners, `replication-db`, embedders and `prediction run` are enterprise only. Vector search also needs the Couchbase Lite Vector Search extension (`CBLITE_VECTOR_SEARCH_PATH`).

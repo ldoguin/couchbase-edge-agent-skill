@@ -1,0 +1,5 @@
+{
+  "name": "couchbase-agent-skills",
+  "description": "Skills that teach coding agents to build with Couchbase Lite tooling, starting with edge agents on nushell and nu_plugin_cbl.",
+  "version": "0.1.0"
+}
